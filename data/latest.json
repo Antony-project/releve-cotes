@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T22:46:17Z",
+ "fetched_at": "2026-12-06T14:38:15Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -10,6 +10,28 @@
   "winamax_fr"
  ],
  "events": [
+  {
+   "id": "2ec97c76610330b584459c0ae2a87b1f",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-12T22:15:00Z",
+   "players": [
+    "Roque Conceicao",
+    "Nilson Rojas"
+   ],
+   "books": {}
+  },
+  {
+   "id": "884c7fa27932aeb8562464d5f51207e7",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-12T22:45:00Z",
+   "players": [
+    "Jacqueline Cavalcanti",
+    "Michelle Montague"
+   ],
+   "books": {}
+  },
   {
    "id": "1d680e1503d77447b8ab5d8513fb0af1",
    "sport_key": "mma_mixed_martial_arts",
@@ -33,6 +55,17 @@
    "books": {}
   },
   {
+   "id": "078207b68fc79de4be76268ba3a52de1",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-12T23:15:00Z",
+   "players": [
+    "Quentin Pasley",
+    "Junior Tafa"
+   ],
+   "books": {}
+  },
+  {
    "id": "e37dd907f456562bae2aedac2ca63470",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
@@ -40,17 +73,6 @@
    "players": [
     "Angela Hill",
     "Shanelle Dyer"
-   ],
-   "books": {}
-  },
-  {
-   "id": "884c7fa27932aeb8562464d5f51207e7",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T02:00:00Z",
-   "players": [
-    "Jacqueline Cavalcanti",
-    "Michelle Montague"
    ],
    "books": {}
   },
@@ -77,28 +99,6 @@
    "books": {}
   },
   {
-   "id": "078207b68fc79de4be76268ba3a52de1",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T02:00:00Z",
-   "players": [
-    "Quentin Pasley",
-    "Junior Tafa"
-   ],
-   "books": {}
-  },
-  {
-   "id": "2ec97c76610330b584459c0ae2a87b1f",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T02:00:00Z",
-   "players": [
-    "Roque Conceicao",
-    "Nilson Rojas"
-   ],
-   "books": {}
-  },
-  {
    "id": "e4f85d189e420fb09af770f664174f50",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
@@ -113,14 +113,14 @@
       "Ethyn Ewing": 1.29,
       "Kyler Phillips": 3.27
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Ethyn Ewing": 1.3,
       "Kyler Phillips": 2.9
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     }
    },
    "consensus_fair": {
@@ -143,19 +143,26 @@
       "Brandon Moreno": 1.44,
       "Charles Johnson": 2.58
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "winamax_fr": {
      "prices": {
-      "Brandon Moreno": 1.42,
-      "Charles Johnson": 2.45
+      "Brandon Moreno": 1.36,
+      "Charles Johnson": 2.65
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
+    },
+    "unibet_fr": {
+     "prices": {
+      "Brandon Moreno": 1.32,
+      "Charles Johnson": 2.7
+     },
+     "last_update": "2026-12-06T14:37:22Z"
     }
    },
    "consensus_fair": {
-    "Brandon Moreno": 0.6375,
-    "Charles Johnson": 0.3626
+    "Brandon Moreno": 0.6581,
+    "Charles Johnson": 0.3419
    }
   },
   {
@@ -173,26 +180,26 @@
       "Alex Pereira": 2.53,
       "Sergey Pavlovich": 1.46
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "winamax_fr": {
      "prices": {
-      "Alex Pereira": 2.55,
-      "Sergey Pavlovich": 1.44
+      "Alex Pereira": 2.45,
+      "Sergey Pavlovich": 1.48
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     },
     "unibet_fr": {
      "prices": {
-      "Alex Pereira": 2.5,
-      "Sergey Pavlovich": 1.45
+      "Alex Pereira": 2.45,
+      "Sergey Pavlovich": 1.39
      },
-     "last_update": "2026-12-05T22:45:34Z"
+     "last_update": "2026-12-06T14:37:22Z"
     }
    },
    "consensus_fair": {
-    "Sergey Pavlovich": 0.6354,
-    "Alex Pereira": 0.3646
+    "Sergey Pavlovich": 0.6318,
+    "Alex Pereira": 0.3682
    }
   },
   {
@@ -210,26 +217,26 @@
       "Charles Oliveira": 1.64,
       "Diego Lopes": 2.15
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "winamax_fr": {
      "prices": {
-      "Charles Oliveira": 1.72,
-      "Diego Lopes": 1.98
+      "Charles Oliveira": 1.64,
+      "Diego Lopes": 2.1
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     },
     "unibet_fr": {
      "prices": {
-      "Charles Oliveira": 1.51,
-      "Diego Lopes": 1.82
+      "Charles Oliveira": 1.59,
+      "Diego Lopes": 2.0
      },
-     "last_update": "2026-12-05T22:45:34Z"
+     "last_update": "2026-12-06T14:37:22Z"
     }
    },
    "consensus_fair": {
-    "Charles Oliveira": 0.5496,
-    "Diego Lopes": 0.4504
+    "Charles Oliveira": 0.562,
+    "Diego Lopes": 0.438
    }
   },
   {
@@ -335,14 +342,14 @@
       "Gabriel Bonfim": 1.56,
       "Sean Brady": 2.28
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.54,
       "Sean Brady": 2.1
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     }
    },
    "consensus_fair": {
@@ -365,14 +372,14 @@
       "Carlos Prates": 1.54,
       "Michael Morales": 2.33
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.52,
       "Michael Morales": 2.3
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     }
    },
    "consensus_fair": {
@@ -395,26 +402,26 @@
       "Joshua Van": 1.76,
       "Manel Kape": 1.95
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "unibet_fr": {
      "prices": {
-      "Joshua Van": 1.54,
-      "Manel Kape": 1.78
+      "Joshua Van": 1.5,
+      "Manel Kape": 1.85
      },
-     "last_update": "2026-12-05T22:45:34Z"
+     "last_update": "2026-12-06T14:37:22Z"
     },
     "winamax_fr": {
      "prices": {
-      "Joshua Van": 1.74,
-      "Manel Kape": 1.96
+      "Joshua Van": 1.68,
+      "Manel Kape": 2.05
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     }
    },
    "consensus_fair": {
-    "Joshua Van": 0.5305,
-    "Manel Kape": 0.4695
+    "Joshua Van": 0.5425,
+    "Manel Kape": 0.4575
    }
   },
   {
@@ -432,21 +439,21 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.89,
       "Robert Whittaker": 1.47
      },
-     "last_update": "2026-12-05T22:45:34Z"
+     "last_update": "2026-12-06T14:37:22Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.0,
       "Robert Whittaker": 1.6
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     }
    },
    "consensus_fair": {
@@ -469,21 +476,21 @@
       "Benoit Saint-Denis": 3.1,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-05T22:44:05Z"
+     "last_update": "2026-12-06T14:36:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-05T22:45:57Z"
+     "last_update": "2026-12-06T14:37:14Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 2.75,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2026-12-05T22:45:34Z"
+     "last_update": "2026-12-06T14:37:22Z"
     }
    },
    "consensus_fair": {
