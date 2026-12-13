@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T20:58:57Z",
+ "fetched_at": "2026-12-13T20:14:36Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -10,466 +10,6 @@
   "winamax_fr"
  ],
  "events": [
-  {
-   "id": "2744b539ea637c4b0e1b52a9d95fabe5",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-12T21:00:00Z",
-   "players": [
-    "Mory Kromah",
-    "Antonio Plazibat"
-   ],
-   "books": {}
-  },
-  {
-   "id": "2ec97c76610330b584459c0ae2a87b1f",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-12T22:15:00Z",
-   "players": [
-    "Roque Conceicao",
-    "Nilson Rojas"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Nilson Rojas": 2.83,
-      "Roque Conceicao": 1.48
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Nilson Rojas": 0.3434,
-    "Roque Conceicao": 0.6566
-   },
-   "consensus_fair": {
-    "Roque Conceicao": 0.6566,
-    "Nilson Rojas": 0.3434
-   }
-  },
-  {
-   "id": "e37dd907f456562bae2aedac2ca63470",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-12T22:45:00Z",
-   "players": [
-    "Angela Hill",
-    "Shanelle Dyer"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Angela Hill": 3.49,
-      "Shanelle Dyer": 1.35
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Angela Hill": 0.2789,
-    "Shanelle Dyer": 0.7211
-   },
-   "consensus_fair": {
-    "Angela Hill": 0.2789,
-    "Shanelle Dyer": 0.7211
-   }
-  },
-  {
-   "id": "6364e09c83206a0aba10818d109f83a0",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-12T23:15:00Z",
-   "players": [
-    "Malcolm Wellmaker",
-    "John Yannis"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "John Yannis": 2.41,
-      "Malcolm Wellmaker": 1.63
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "John Yannis": 0.4035,
-    "Malcolm Wellmaker": 0.5965
-   },
-   "consensus_fair": {
-    "Malcolm Wellmaker": 0.5965,
-    "John Yannis": 0.4035
-   }
-  },
-  {
-   "id": "884c7fa27932aeb8562464d5f51207e7",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-12T23:45:00Z",
-   "players": [
-    "Jacqueline Cavalcanti",
-    "Michelle Montague"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Jacqueline Cavalcanti": 2.4,
-      "Michelle Montague": 1.63
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Jacqueline Cavalcanti": 0.4045,
-    "Michelle Montague": 0.5955
-   },
-   "consensus_fair": {
-    "Jacqueline Cavalcanti": 0.4045,
-    "Michelle Montague": 0.5955
-   }
-  },
-  {
-   "id": "078207b68fc79de4be76268ba3a52de1",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T00:15:00Z",
-   "players": [
-    "Quentin Pasley",
-    "Junior Tafa"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Junior Tafa": 4.1,
-      "Quentin Pasley": 1.27
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Junior Tafa": 0.2365,
-    "Quentin Pasley": 0.7635
-   },
-   "consensus_fair": {
-    "Quentin Pasley": 0.7635,
-    "Junior Tafa": 0.2365
-   }
-  },
-  {
-   "id": "06e286cfdb55fd3f115ba89b2a412e66",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T00:45:00Z",
-   "players": [
-    "Chris Gutierrez",
-    "Cody Haddon"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Chris Gutierrez": 4.25,
-      "Cody Haddon": 1.26
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Chris Gutierrez": 0.2287,
-    "Cody Haddon": 0.7713
-   },
-   "consensus_fair": {
-    "Chris Gutierrez": 0.2287,
-    "Cody Haddon": 0.7713
-   }
-  },
-  {
-   "id": "1d680e1503d77447b8ab5d8513fb0af1",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T01:15:00Z",
-   "players": [
-    "Chris Padilla",
-    "Chase Hooper"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Chase Hooper": 2.47,
-      "Chris Padilla": 1.6
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Chase Hooper": 0.3931,
-    "Chris Padilla": 0.6069
-   },
-   "consensus_fair": {
-    "Chris Padilla": 0.6069,
-    "Chase Hooper": 0.3931
-   }
-  },
-  {
-   "id": "e4f85d189e420fb09af770f664174f50",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T01:45:00Z",
-   "players": [
-    "Kyler Phillips",
-    "Ethyn Ewing"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Ethyn Ewing": 1.4,
-      "Kyler Phillips": 3.19
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Ethyn Ewing": 0.695,
-    "Kyler Phillips": 0.305
-   },
-   "consensus_fair": {
-    "Kyler Phillips": 0.305,
-    "Ethyn Ewing": 0.695
-   }
-  },
-  {
-   "id": "56f5df9c85bd6d84fd7a9063efc4e581",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T02:15:00Z",
-   "players": [
-    "Damian Pinas",
-    "Christopher Ewert"
-   ],
-   "books": {
-    "betclic_fr": {
-     "prices": {
-      "Christopher Ewert": 8.25,
-      "Damian Pinas": 1.04
-     },
-     "last_update": "2026-12-12T20:57:01Z"
-    },
-    "winamax_fr": {
-     "prices": {
-      "Christopher Ewert": 6.5,
-      "Damian Pinas": 1.08
-     },
-     "last_update": "2026-12-12T20:58:28Z"
-    },
-    "pinnacle": {
-     "prices": {
-      "Christopher Ewert": 7.71,
-      "Damian Pinas": 1.11
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Christopher Ewert": 0.1259,
-    "Damian Pinas": 0.8741
-   },
-   "consensus_fair": {
-    "Damian Pinas": 0.8732,
-    "Christopher Ewert": 0.1268
-   }
-  },
-  {
-   "id": "129725e255a593caf7bbcd3ef179eb0e",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T02:45:00Z",
-   "players": [
-    "King Green",
-    "Jared Gordon"
-   ],
-   "books": {
-    "pinnacle": {
-     "prices": {
-      "Jared Gordon": 2.94,
-      "King Green": 1.45
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    },
-    "betclic_fr": {
-     "prices": {
-      "Jared Gordon": 2.9,
-      "King Green": 1.36
-     },
-     "last_update": "2026-12-12T20:57:01Z"
-    },
-    "winamax_fr": {
-     "prices": {
-      "Jared Gordon": 2.6,
-      "King Green": 1.42
-     },
-     "last_update": "2026-12-12T20:58:28Z"
-    },
-    "unibet_fr": {
-     "prices": {
-      "Jared Gordon": 2.55,
-      "King Green": 1.4
-     },
-     "last_update": "2026-12-12T20:58:27Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Jared Gordon": 0.3303,
-    "King Green": 0.6697
-   },
-   "consensus_fair": {
-    "King Green": 0.6607,
-    "Jared Gordon": 0.3393
-   }
-  },
-  {
-   "id": "8b46f803bc4422591dadec99e4448a1a",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T03:15:00Z",
-   "players": [
-    "Brandon Moreno",
-    "Charles Johnson"
-   ],
-   "books": {
-    "betclic_fr": {
-     "prices": {
-      "Brandon Moreno": 1.34,
-      "Charles Johnson": 3.0
-     },
-     "last_update": "2026-12-12T20:57:01Z"
-    },
-    "winamax_fr": {
-     "prices": {
-      "Brandon Moreno": 1.36,
-      "Charles Johnson": 2.85
-     },
-     "last_update": "2026-12-12T20:58:28Z"
-    },
-    "unibet_fr": {
-     "prices": {
-      "Brandon Moreno": 1.34,
-      "Charles Johnson": 2.75
-     },
-     "last_update": "2026-12-12T20:58:27Z"
-    },
-    "pinnacle": {
-     "prices": {
-      "Brandon Moreno": 1.41,
-      "Charles Johnson": 3.13
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Brandon Moreno": 0.6894,
-    "Charles Johnson": 0.3106
-   },
-   "consensus_fair": {
-    "Brandon Moreno": 0.6825,
-    "Charles Johnson": 0.3175
-   }
-  },
-  {
-   "id": "579d237070d5d36330194867176cb694",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T03:45:00Z",
-   "players": [
-    "Sergey Pavlovich",
-    "Alex Pereira"
-   ],
-   "books": {
-    "betclic_fr": {
-     "prices": {
-      "Alex Pereira": 2.35,
-      "Sergey Pavlovich": 1.52
-     },
-     "last_update": "2026-12-12T20:57:01Z"
-    },
-    "winamax_fr": {
-     "prices": {
-      "Alex Pereira": 2.35,
-      "Sergey Pavlovich": 1.52
-     },
-     "last_update": "2026-12-12T20:58:28Z"
-    },
-    "unibet_fr": {
-     "prices": {
-      "Alex Pereira": 2.3,
-      "Sergey Pavlovich": 1.49
-     },
-     "last_update": "2026-12-12T20:58:27Z"
-    },
-    "pinnacle": {
-     "prices": {
-      "Alex Pereira": 2.47,
-      "Sergey Pavlovich": 1.6
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Alex Pereira": 0.3931,
-    "Sergey Pavlovich": 0.6069
-   },
-   "consensus_fair": {
-    "Sergey Pavlovich": 0.607,
-    "Alex Pereira": 0.393
-   }
-  },
-  {
-   "id": "a76e5fe6c1ea7ed1398b624857d980fc",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-13T04:15:00Z",
-   "players": [
-    "Charles Oliveira",
-    "Diego Lopes"
-   ],
-   "books": {
-    "betclic_fr": {
-     "prices": {
-      "Charles Oliveira": 1.61,
-      "Diego Lopes": 2.2
-     },
-     "last_update": "2026-12-12T20:57:01Z"
-    },
-    "winamax_fr": {
-     "prices": {
-      "Charles Oliveira": 1.6,
-      "Diego Lopes": 2.15
-     },
-     "last_update": "2026-12-12T20:58:28Z"
-    },
-    "unibet_fr": {
-     "prices": {
-      "Charles Oliveira": 1.57,
-      "Diego Lopes": 2.1
-     },
-     "last_update": "2026-12-12T20:58:27Z"
-    },
-    "pinnacle": {
-     "prices": {
-      "Charles Oliveira": 1.68,
-      "Diego Lopes": 2.31
-     },
-     "last_update": "2026-12-12T20:58:26Z"
-    }
-   },
-   "pinnacle_fair": {
-    "Charles Oliveira": 0.5789,
-    "Diego Lopes": 0.4211
-   },
-   "consensus_fair": {
-    "Charles Oliveira": 0.5755,
-    "Diego Lopes": 0.4245
-   }
-  },
   {
    "id": "c0d24eeb24d69c7f938f38f857924c72",
    "sport_key": "mma_mixed_martial_arts",
@@ -573,14 +113,14 @@
       "Gabriel Bonfim": 1.58,
       "Sean Brady": 2.23
      },
-     "last_update": "2026-12-12T20:57:01Z"
+     "last_update": "2026-12-13T20:13:25Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.54,
       "Sean Brady": 2.1
      },
-     "last_update": "2026-12-12T20:58:28Z"
+     "last_update": "2026-12-13T20:14:34Z"
     }
    },
    "consensus_fair": {
@@ -603,14 +143,14 @@
       "Carlos Prates": 1.48,
       "Michael Morales": 2.45
      },
-     "last_update": "2026-12-12T20:57:01Z"
+     "last_update": "2026-12-13T20:13:25Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.5,
       "Michael Morales": 2.35
      },
-     "last_update": "2026-12-12T20:58:28Z"
+     "last_update": "2026-12-13T20:14:34Z"
     }
    },
    "consensus_fair": {
@@ -633,21 +173,21 @@
       "Joshua Van": 1.73,
       "Manel Kape": 2.0
      },
-     "last_update": "2026-12-12T20:57:01Z"
+     "last_update": "2026-12-13T20:13:25Z"
     },
     "unibet_fr": {
      "prices": {
       "Joshua Van": 1.55,
       "Manel Kape": 1.78
      },
-     "last_update": "2026-12-12T20:58:27Z"
+     "last_update": "2026-12-13T20:14:20Z"
     },
     "winamax_fr": {
      "prices": {
       "Joshua Van": 1.74,
       "Manel Kape": 1.96
      },
-     "last_update": "2026-12-12T20:58:28Z"
+     "last_update": "2026-12-13T20:14:34Z"
     }
    },
    "consensus_fair": {
@@ -670,21 +210,21 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2026-12-12T20:57:01Z"
+     "last_update": "2026-12-13T20:13:25Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.87,
       "Robert Whittaker": 1.48
      },
-     "last_update": "2026-12-12T20:58:27Z"
+     "last_update": "2026-12-13T20:14:20Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.0,
       "Robert Whittaker": 1.62
      },
-     "last_update": "2026-12-12T20:58:28Z"
+     "last_update": "2026-12-13T20:14:34Z"
     }
    },
    "consensus_fair": {
@@ -707,26 +247,60 @@
       "Benoit Saint-Denis": 3.1,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-12T20:57:01Z"
+     "last_update": "2026-12-13T20:13:25Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-12T20:58:28Z"
+     "last_update": "2026-12-13T20:14:34Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 2.75,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2026-12-12T20:58:27Z"
+     "last_update": "2026-12-13T20:14:20Z"
     }
    },
    "consensus_fair": {
     "Quillan Salkilld": 0.6997,
     "Benoit Saint-Denis": 0.3003
+   }
+  },
+  {
+   "id": "65e56e150910d104b34928d07e487c69",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2027-02-21T04:30:00Z",
+   "players": [
+    "Jorge Masvidal",
+    "Mike Perry"
+   ],
+   "books": {}
+  },
+  {
+   "id": "271c2f58a43ed251f362d1f456ee4864",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2027-02-21T05:00:00Z",
+   "players": [
+    "Sean Strickland",
+    "Nassourdine Imavov"
+   ],
+   "books": {
+    "betclic_fr": {
+     "prices": {
+      "Nassourdine Imavov": 1.9,
+      "Sean Strickland": 1.8
+     },
+     "last_update": "2026-12-13T20:13:25Z"
+    }
+   },
+   "consensus_fair": {
+    "Sean Strickland": 0.5135,
+    "Nassourdine Imavov": 0.4865
    }
   },
   {
@@ -748,6 +322,28 @@
    "players": [
     "Islam Makhachev",
     "Michael Morales"
+   ],
+   "books": {}
+  },
+  {
+   "id": "a8bb323b06b3b1512ad02b9618553f60",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2027-06-27T00:00:00Z",
+   "players": [
+    "Ciryl Gane",
+    "Alex Pereira"
+   ],
+   "books": {}
+  },
+  {
+   "id": "e9415b5e0900005e9e06522e47f23aba",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2027-06-27T00:00:00Z",
+   "players": [
+    "Alex Pereira",
+    "Josh Hokit"
    ],
    "books": {}
   },
