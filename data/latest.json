@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T20:14:36Z",
+ "fetched_at": "2026-12-14T23:12:05Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -10,6 +10,203 @@
   "winamax_fr"
  ],
  "events": [
+  {
+   "id": "ab53f684f620e0094dd584362b3c4f16",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T01:00:00Z",
+   "players": [
+    "Brahyan Zurcher",
+    "Damion Nelson"
+   ],
+   "books": {}
+  },
+  {
+   "id": "d5a91c429c0505727fb4bd190a6aacf1",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T01:00:00Z",
+   "players": [
+    "Charlie Cleveland",
+    "Luther Egerson"
+   ],
+   "books": {}
+  },
+  {
+   "id": "51cd0b9d4876332d9f1a64fc0a393db7",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T01:00:00Z",
+   "players": [
+    "Roberto Hernandez",
+    "Chris Mecate"
+   ],
+   "books": {}
+  },
+  {
+   "id": "4410598424f8ef02002b6d653d3762c1",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T01:00:00Z",
+   "players": [
+    "Davi Bittencourt",
+    "Mason Carzino-Hartshorn"
+   ],
+   "books": {}
+  },
+  {
+   "id": "6302a775072191cd4a2d78a2407a3e2f",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T01:00:00Z",
+   "players": [
+    "Shealor Ladd",
+    "Wildemar Santos"
+   ],
+   "books": {}
+  },
+  {
+   "id": "827c86031be3d3944d169edebacfaad0",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T15:00:00Z",
+   "players": [
+    "Abdoul Abdouraguimov",
+    "Andreeas Binder"
+   ],
+   "books": {
+    "winamax_fr": {
+     "prices": {
+      "Abdoul Abdouraguimov": 1.11,
+      "Andreeas Binder": 4.0
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    },
+    "unibet_fr": {
+     "prices": {
+      "Abdoul Abdouraguimov": 1.03,
+      "Andreeas Binder": 4.5
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    }
+   },
+   "consensus_fair": {
+    "Abdoul Abdouraguimov": 0.7983,
+    "Andreeas Binder": 0.2017
+   }
+  },
+  {
+   "id": "f8d29ade3d52ee1c0cf48810f2143ba7",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T15:00:00Z",
+   "players": [
+    "Oualy Tandia",
+    "Alex Lohore"
+   ],
+   "books": {
+    "winamax_fr": {
+     "prices": {
+      "Alex Lohore": 2.1,
+      "Oualy Tandia": 1.49
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    },
+    "unibet_fr": {
+     "prices": {
+      "Alex Lohore": 2.0,
+      "Oualy Tandia": 1.44
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    }
+   },
+   "consensus_fair": {
+    "Oualy Tandia": 0.5832,
+    "Alex Lohore": 0.4168
+   }
+  },
+  {
+   "id": "760ab3e83638664c01db29d8c585f7cc",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T15:00:00Z",
+   "players": [
+    "Baris Adiguzel",
+    "Jack Shore"
+   ],
+   "books": {}
+  },
+  {
+   "id": "d446ded0e7fcc5949045bfe7523bdeb0",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T15:00:00Z",
+   "players": [
+    "Boris Mbarga Atangana",
+    "Bryan Battle"
+   ],
+   "books": {
+    "unibet_fr": {
+     "prices": {
+      "Boris Mbarga Atangana": 1.33,
+      "Bryan Battle": 2.25
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    },
+    "winamax_fr": {
+     "prices": {
+      "Boris Mbarga Atangana": 1.35,
+      "Bryan Battle": 2.45
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    }
+   },
+   "consensus_fair": {
+    "Boris Mbarga Atangana": 0.6366,
+    "Bryan Battle": 0.3634
+   }
+  },
+  {
+   "id": "257113198ad1d25b323e47137c92116c",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T15:00:00Z",
+   "players": [
+    "Dean Garnett",
+    "Bryce Meredith"
+   ],
+   "books": {}
+  },
+  {
+   "id": "7d39b234b628dfa2dccfaac2ffe5ad2c",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T15:00:00Z",
+   "players": [
+    "Fabian Edwards",
+    "Ilian Bouafia"
+   ],
+   "books": {
+    "unibet_fr": {
+     "prices": {
+      "Fabian Edwards": 1.44,
+      "Ilian Bouafia": 2.0
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    },
+    "winamax_fr": {
+     "prices": {
+      "Fabian Edwards": 1.48,
+      "Ilian Bouafia": 2.1
+     },
+     "last_update": "2026-12-14T23:11:43Z"
+    }
+   },
+   "consensus_fair": {
+    "Fabian Edwards": 0.584,
+    "Ilian Bouafia": 0.416
+   }
+  },
   {
    "id": "c0d24eeb24d69c7f938f38f857924c72",
    "sport_key": "mma_mixed_martial_arts",
@@ -113,14 +310,14 @@
       "Gabriel Bonfim": 1.58,
       "Sean Brady": 2.23
      },
-     "last_update": "2026-12-13T20:13:25Z"
+     "last_update": "2026-12-14T23:10:25Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.54,
       "Sean Brady": 2.1
      },
-     "last_update": "2026-12-13T20:14:34Z"
+     "last_update": "2026-12-14T23:11:43Z"
     }
    },
    "consensus_fair": {
@@ -140,22 +337,22 @@
    "books": {
     "betclic_fr": {
      "prices": {
-      "Carlos Prates": 1.48,
-      "Michael Morales": 2.45
+      "Carlos Prates": 1.51,
+      "Michael Morales": 2.38
      },
-     "last_update": "2026-12-13T20:13:25Z"
+     "last_update": "2026-12-14T23:10:25Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.5,
       "Michael Morales": 2.35
      },
-     "last_update": "2026-12-13T20:14:34Z"
+     "last_update": "2026-12-14T23:11:43Z"
     }
    },
    "consensus_fair": {
-    "Carlos Prates": 0.6169,
-    "Michael Morales": 0.3831
+    "Carlos Prates": 0.6111,
+    "Michael Morales": 0.3889
    }
   },
   {
@@ -173,21 +370,21 @@
       "Joshua Van": 1.73,
       "Manel Kape": 2.0
      },
-     "last_update": "2026-12-13T20:13:25Z"
+     "last_update": "2026-12-14T23:10:25Z"
     },
     "unibet_fr": {
      "prices": {
       "Joshua Van": 1.55,
       "Manel Kape": 1.78
      },
-     "last_update": "2026-12-13T20:14:20Z"
+     "last_update": "2026-12-14T23:11:43Z"
     },
     "winamax_fr": {
      "prices": {
       "Joshua Van": 1.74,
       "Manel Kape": 1.96
      },
-     "last_update": "2026-12-13T20:14:34Z"
+     "last_update": "2026-12-14T23:11:43Z"
     }
    },
    "consensus_fair": {
@@ -210,21 +407,21 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2026-12-13T20:13:25Z"
+     "last_update": "2026-12-14T23:10:25Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.87,
       "Robert Whittaker": 1.48
      },
-     "last_update": "2026-12-13T20:14:20Z"
+     "last_update": "2026-12-14T23:11:43Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.0,
       "Robert Whittaker": 1.62
      },
-     "last_update": "2026-12-13T20:14:34Z"
+     "last_update": "2026-12-14T23:11:43Z"
     }
    },
    "consensus_fair": {
@@ -244,30 +441,41 @@
    "books": {
     "betclic_fr": {
      "prices": {
-      "Benoit Saint-Denis": 3.1,
-      "Quillan Salkilld": 1.32
+      "Benoit Saint-Denis": 3.35,
+      "Quillan Salkilld": 1.28
      },
-     "last_update": "2026-12-13T20:13:25Z"
+     "last_update": "2026-12-14T23:10:25Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-13T20:14:34Z"
+     "last_update": "2026-12-14T23:11:43Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 2.75,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2026-12-13T20:14:20Z"
+     "last_update": "2026-12-14T23:11:43Z"
     }
    },
    "consensus_fair": {
-    "Quillan Salkilld": 0.6997,
-    "Benoit Saint-Denis": 0.3003
+    "Quillan Salkilld": 0.707,
+    "Benoit Saint-Denis": 0.293
    }
+  },
+  {
+   "id": "7084603082546dd9dc34e2571d05bfe1",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2027-02-14T00:00:00Z",
+   "players": [
+    "Julianna Pena",
+    "Cris Cyborg"
+   ],
+   "books": {}
   },
   {
    "id": "65e56e150910d104b34928d07e487c69",
@@ -278,7 +486,19 @@
     "Jorge Masvidal",
     "Mike Perry"
    ],
-   "books": {}
+   "books": {
+    "betclic_fr": {
+     "prices": {
+      "Jorge Masvidal": 2.28,
+      "Mike Perry": 1.56
+     },
+     "last_update": "2026-12-14T23:10:25Z"
+    }
+   },
+   "consensus_fair": {
+    "Jorge Masvidal": 0.4063,
+    "Mike Perry": 0.5938
+   }
   },
   {
    "id": "271c2f58a43ed251f362d1f456ee4864",
@@ -292,15 +512,22 @@
    "books": {
     "betclic_fr": {
      "prices": {
-      "Nassourdine Imavov": 1.9,
-      "Sean Strickland": 1.8
+      "Nassourdine Imavov": 1.95,
+      "Sean Strickland": 1.76
      },
-     "last_update": "2026-12-13T20:13:25Z"
+     "last_update": "2026-12-14T23:10:25Z"
+    },
+    "winamax_fr": {
+     "prices": {
+      "Nassourdine Imavov": 2.0,
+      "Sean Strickland": 1.7
+     },
+     "last_update": "2026-12-14T23:11:43Z"
     }
    },
    "consensus_fair": {
-    "Sean Strickland": 0.5135,
-    "Nassourdine Imavov": 0.4865
+    "Sean Strickland": 0.5331,
+    "Nassourdine Imavov": 0.4669
    }
   },
   {
@@ -476,6 +703,28 @@
    "players": [
     "Kayla Harrison",
     "Joselyne Edwards"
+   ],
+   "books": {}
+  },
+  {
+   "id": "da9facc7d32071c5b55efb00b9e90069",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2028-06-02T02:00:00Z",
+   "players": [
+    "Justin Gaethje",
+    "Diego Lopes"
+   ],
+   "books": {}
+  },
+  {
+   "id": "c8b1398222d65fa5a9eaf87c3e5f87eb",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2028-06-02T02:00:00Z",
+   "players": [
+    "Max Holloway",
+    "Diego Lopes"
    ],
    "books": {}
   },
