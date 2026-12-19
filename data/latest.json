@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T10:57:05Z",
+ "fetched_at": "2026-12-19T16:00:24Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -10,61 +10,6 @@
   "winamax_fr"
  ],
  "events": [
-  {
-   "id": "353de0c34dce7e940a91db61f0af7e51",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-19T15:00:00Z",
-   "players": [
-    "Adam Niedzwiedz",
-    "Dawid Kuczmarski"
-   ],
-   "books": {}
-  },
-  {
-   "id": "2bb3f65eca24789d5e364c2ad650de30",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-19T15:00:00Z",
-   "players": [
-    "Hugo Deux",
-    "Adam Soldaev"
-   ],
-   "books": {}
-  },
-  {
-   "id": "34be0f0b95d4da4c4b871152dfab7dd3",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-19T15:00:00Z",
-   "players": [
-    "Zakaria Hamou",
-    "Amin Bouazza"
-   ],
-   "books": {}
-  },
-  {
-   "id": "ae3369ddd1b2e37355bf2a72d4d17575",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-19T15:00:00Z",
-   "players": [
-    "Lorenzo Parente",
-    "Stiven Shehu"
-   ],
-   "books": {}
-  },
-  {
-   "id": "dee9b498539dd4fb2088596da4e4d134",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-19T15:00:00Z",
-   "players": [
-    "Mathilde Aschenbrenner",
-    "Shelda Chipito"
-   ],
-   "books": {}
-  },
   {
    "id": "89ae6edf8912ca62ccb2181817eb96a1",
    "sport_key": "mma_mixed_martial_arts",
@@ -132,6 +77,72 @@
    "books": {}
   },
   {
+   "id": "dee9b498539dd4fb2088596da4e4d134",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T16:10:00Z",
+   "players": [
+    "Mathilde Aschenbrenner",
+    "Shelda Chipito"
+   ],
+   "books": {}
+  },
+  {
+   "id": "ae3369ddd1b2e37355bf2a72d4d17575",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T16:35:00Z",
+   "players": [
+    "Lorenzo Parente",
+    "Stiven Shehu"
+   ],
+   "books": {}
+  },
+  {
+   "id": "353de0c34dce7e940a91db61f0af7e51",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T17:00:00Z",
+   "players": [
+    "Adam Niedzwiedz",
+    "Dawid Kuczmarski"
+   ],
+   "books": {}
+  },
+  {
+   "id": "2bb3f65eca24789d5e364c2ad650de30",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T17:00:00Z",
+   "players": [
+    "Hugo Deux",
+    "Adam Soldaev"
+   ],
+   "books": {}
+  },
+  {
+   "id": "58df3dad91451544adf0796c49a13371",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T17:00:00Z",
+   "players": [
+    "Kacper Sochacki",
+    "Aleksander Winiarski"
+   ],
+   "books": {}
+  },
+  {
+   "id": "34be0f0b95d4da4c4b871152dfab7dd3",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-19T17:00:00Z",
+   "players": [
+    "Zakaria Hamou",
+    "Amin Bouazza"
+   ],
+   "books": {}
+  },
+  {
    "id": "aa273a6c85bda0092b66c99bbaed3994",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
@@ -161,17 +172,6 @@
    "players": [
     "Dawid Kuczmarski",
     "Adam Niedźwiedź"
-   ],
-   "books": {}
-  },
-  {
-   "id": "58df3dad91451544adf0796c49a13371",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-19T18:00:00Z",
-   "players": [
-    "Kacper Sochacki",
-    "Aleksander Winiarski"
    ],
    "books": {}
   },
@@ -234,14 +234,14 @@
       "Fabian Edwards": 1.38,
       "Ilian Bouafia": 2.6
      },
-     "last_update": "2026-12-19T10:56:03Z"
+     "last_update": "2026-12-19T15:59:22Z"
     },
     "winamax_fr": {
      "prices": {
       "Fabian Edwards": 1.35,
       "Ilian Bouafia": 2.45
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
@@ -272,22 +272,22 @@
    "books": {
     "winamax_fr": {
      "prices": {
-      "Alex Lohore": 2.6,
-      "Oualy Tandia": 1.36
+      "Alex Lohore": 3.0,
+      "Oualy Tandia": 1.3
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     },
     "unibet_fr": {
      "prices": {
-      "Alex Lohore": 2.65,
-      "Oualy Tandia": 1.37
+      "Alex Lohore": 2.75,
+      "Oualy Tandia": 1.35
      },
-     "last_update": "2026-12-19T10:56:03Z"
+     "last_update": "2026-12-19T15:59:22Z"
     }
    },
    "consensus_fair": {
-    "Oualy Tandia": 0.6579,
-    "Alex Lohore": 0.3421
+    "Oualy Tandia": 0.6842,
+    "Alex Lohore": 0.3158
    }
   },
   {
@@ -305,14 +305,14 @@
       "Abdoul Abdouraguimov": 1.27,
       "Andreeas Binder": 2.8
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     },
     "unibet_fr": {
      "prices": {
       "Abdoul Abdouraguimov": 1.29,
       "Andreeas Binder": 2.95
      },
-     "last_update": "2026-12-19T10:56:03Z"
+     "last_update": "2026-12-19T15:59:22Z"
     }
    },
    "consensus_fair": {
@@ -335,14 +335,14 @@
       "Boris Mbarga Atangana": 1.38,
       "Bryan Battle": 2.6
      },
-     "last_update": "2026-12-19T10:56:03Z"
+     "last_update": "2026-12-19T15:59:22Z"
     },
     "winamax_fr": {
      "prices": {
       "Boris Mbarga Atangana": 1.35,
       "Bryan Battle": 2.45
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
@@ -365,7 +365,7 @@
       "Mitchell McKee": 2.55,
       "Taylor Lapilus": 1.35
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
@@ -520,7 +520,7 @@
       "Steve Garcia Jr.": 1.98,
       "Yair Rodriguez": 1.64
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
@@ -540,22 +540,22 @@
    "books": {
     "betclic_fr": {
      "prices": {
-      "Gabriel Bonfim": 1.58,
-      "Sean Brady": 2.23
+      "Gabriel Bonfim": 1.6,
+      "Sean Brady": 2.2
      },
-     "last_update": "2026-12-19T10:53:23Z"
+     "last_update": "2026-12-19T15:59:41Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.54,
       "Sean Brady": 2.1
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
-    "Gabriel Bonfim": 0.5811,
-    "Sean Brady": 0.4189
+    "Gabriel Bonfim": 0.5779,
+    "Sean Brady": 0.4221
    }
   },
   {
@@ -573,14 +573,14 @@
       "Carlos Prates": 1.51,
       "Michael Morales": 2.38
      },
-     "last_update": "2026-12-19T10:53:23Z"
+     "last_update": "2026-12-19T15:59:41Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.54,
       "Michael Morales": 2.25
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
@@ -603,21 +603,21 @@
       "Joshua Van": 1.69,
       "Manel Kape": 2.05
      },
-     "last_update": "2026-12-19T10:53:23Z"
+     "last_update": "2026-12-19T15:59:41Z"
     },
     "unibet_fr": {
      "prices": {
       "Joshua Van": 1.55,
       "Manel Kape": 1.78
      },
-     "last_update": "2026-12-19T10:56:03Z"
+     "last_update": "2026-12-19T15:59:22Z"
     },
     "winamax_fr": {
      "prices": {
       "Joshua Van": 1.74,
       "Manel Kape": 1.96
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
@@ -640,21 +640,21 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2026-12-19T10:53:23Z"
+     "last_update": "2026-12-19T15:59:41Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.87,
       "Robert Whittaker": 1.48
      },
-     "last_update": "2026-12-19T10:56:03Z"
+     "last_update": "2026-12-19T15:59:22Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.0,
       "Robert Whittaker": 1.62
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
@@ -677,21 +677,21 @@
       "Benoit Saint-Denis": 3.35,
       "Quillan Salkilld": 1.28
      },
-     "last_update": "2026-12-19T10:53:23Z"
+     "last_update": "2026-12-19T15:59:41Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 2.75,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2026-12-19T10:56:03Z"
+     "last_update": "2026-12-19T15:59:22Z"
     }
    },
    "consensus_fair": {
@@ -725,7 +725,7 @@
       "Jorge Masvidal": 2.43,
       "Mike Perry": 1.49
      },
-     "last_update": "2026-12-19T10:53:23Z"
+     "last_update": "2026-12-19T15:59:41Z"
     }
    },
    "consensus_fair": {
@@ -745,22 +745,22 @@
    "books": {
     "betclic_fr": {
      "prices": {
-      "Nassourdine Imavov": 2.05,
-      "Sean Strickland": 1.69
+      "Nassourdine Imavov": 1.95,
+      "Sean Strickland": 1.76
      },
-     "last_update": "2026-12-19T10:53:23Z"
+     "last_update": "2026-12-19T15:59:41Z"
     },
     "winamax_fr": {
      "prices": {
       "Nassourdine Imavov": 2.0,
       "Sean Strickland": 1.7
      },
-     "last_update": "2026-12-19T10:56:59Z"
+     "last_update": "2026-12-19T15:59:39Z"
     }
    },
    "consensus_fair": {
-    "Sean Strickland": 0.5443,
-    "Nassourdine Imavov": 0.4557
+    "Sean Strickland": 0.5331,
+    "Nassourdine Imavov": 0.4669
    }
   },
   {
