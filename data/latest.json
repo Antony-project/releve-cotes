@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T00:45:19Z",
+ "fetched_at": "2026-12-29T13:51:35Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -18,6 +18,17 @@
    "players": [
     "Vladimír Lengál",
     "Josef Hala"
+   ],
+   "books": {}
+  },
+  {
+   "id": "11b8b1f912da547ce2aefcda12b8031d",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2026-12-29T16:00:00Z",
+   "players": [
+    "Václav Žemla",
+    "Simon Seiler"
    ],
    "books": {}
   },
@@ -77,17 +88,6 @@
    "books": {}
   },
   {
-   "id": "80b58f3b4834b46fc1e794e4aa690e36",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
-   "players": [
-    "Krzysztof Jotko",
-    "Makhmud Muradov"
-   ],
-   "books": {}
-  },
-  {
    "id": "01917975a860dbdac9d967d232e8da54",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
@@ -99,13 +99,13 @@
    "books": {}
   },
   {
-   "id": "11b8b1f912da547ce2aefcda12b8031d",
+   "id": "80b58f3b4834b46fc1e794e4aa690e36",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
+   "commence_time": "2026-12-29T18:00:00Z",
    "players": [
-    "Václav Žemla",
-    "Simon Seiler"
+    "Krzysztof Jotko",
+    "Makhmud Muradov"
    ],
    "books": {}
   },
@@ -234,19 +234,30 @@
       "Steve Garcia Jr.": 1.6,
       "Yair Rodriguez": 2.2
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     },
     "betclic_fr": {
      "prices": {
       "Steve Garcia Jr.": 1.63,
       "Yair Rodriguez": 2.15
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
+    },
+    "pinnacle": {
+     "prices": {
+      "Steve Garcia Jr.": 1.7,
+      "Yair Rodriguez": 2.21
+     },
+     "last_update": "2026-12-29T13:51:08Z"
     }
    },
+   "pinnacle_fair": {
+    "Steve Garcia Jr.": 0.5652,
+    "Yair Rodriguez": 0.4348
+   },
    "consensus_fair": {
-    "Yair Rodriguez": 0.4262,
-    "Steve Garcia Jr.": 0.5738
+    "Yair Rodriguez": 0.429,
+    "Steve Garcia Jr.": 0.571
    }
   },
   {
@@ -264,7 +275,7 @@
       "Daniel Rodriguez": 4.2,
       "Roberto Soldic": 1.15
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     }
    },
    "consensus_fair": {
@@ -287,14 +298,14 @@
       "Gabriel Bonfim": 1.64,
       "Sean Brady": 2.15
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.54,
       "Sean Brady": 2.1
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     }
    },
    "consensus_fair": {
@@ -317,14 +328,14 @@
       "Carlos Prates": 1.51,
       "Michael Morales": 2.38
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.54,
       "Michael Morales": 2.25
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     }
    },
    "consensus_fair": {
@@ -347,21 +358,21 @@
       "Joshua Van": 1.64,
       "Manel Kape": 2.15
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     },
     "unibet_fr": {
      "prices": {
       "Joshua Van": 1.59,
       "Manel Kape": 1.85
      },
-     "last_update": "2026-12-29T00:44:53Z"
+     "last_update": "2026-12-29T13:51:33Z"
     },
     "winamax_fr": {
      "prices": {
       "Joshua Van": 1.74,
       "Manel Kape": 1.96
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     }
    },
    "consensus_fair": {
@@ -384,21 +395,21 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.95,
       "Robert Whittaker": 1.52
      },
-     "last_update": "2026-12-29T00:44:53Z"
+     "last_update": "2026-12-29T13:51:33Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.05,
       "Robert Whittaker": 1.66
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     }
    },
    "consensus_fair": {
@@ -421,21 +432,21 @@
       "Benoit Saint-Denis": 3.35,
       "Quillan Salkilld": 1.28
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.1,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2026-12-29T00:44:53Z"
+     "last_update": "2026-12-29T13:51:33Z"
     }
    },
    "consensus_fair": {
@@ -469,14 +480,14 @@
       "Jorge Masvidal": 2.4,
       "Mike Perry": 1.5
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     },
     "winamax_fr": {
      "prices": {
       "Jorge Masvidal": 2.35,
       "Mike Perry": 1.45
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     }
    },
    "consensus_fair": {
@@ -499,21 +510,21 @@
       "Nassourdine Imavov": 1.9,
       "Sean Strickland": 1.8
      },
-     "last_update": "2026-12-29T00:43:53Z"
+     "last_update": "2026-12-29T13:51:27Z"
     },
     "winamax_fr": {
      "prices": {
       "Nassourdine Imavov": 1.94,
       "Sean Strickland": 1.74
      },
-     "last_update": "2026-12-29T00:44:33Z"
+     "last_update": "2026-12-29T13:50:41Z"
     },
     "unibet_fr": {
      "prices": {
       "Nassourdine Imavov": 1.85,
       "Sean Strickland": 1.75
      },
-     "last_update": "2026-12-29T00:44:53Z"
+     "last_update": "2026-12-29T13:51:33Z"
     }
    },
    "consensus_fair": {
