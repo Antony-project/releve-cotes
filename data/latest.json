@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T13:51:35Z",
+ "fetched_at": "2026-12-29T22:19:58Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -10,105 +10,6 @@
   "winamax_fr"
  ],
  "events": [
-  {
-   "id": "386a87e5aab20b569688f4083cb8b0df",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T15:00:00Z",
-   "players": [
-    "Vladimír Lengál",
-    "Josef Hala"
-   ],
-   "books": {}
-  },
-  {
-   "id": "11b8b1f912da547ce2aefcda12b8031d",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T16:00:00Z",
-   "players": [
-    "Václav Žemla",
-    "Simon Seiler"
-   ],
-   "books": {}
-  },
-  {
-   "id": "1369c158d4404bf5bb7099b3eb2bce69",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
-   "players": [
-    "Will Fleury",
-    "Daniel Skvor"
-   ],
-   "books": {}
-  },
-  {
-   "id": "c2dc48a3229b0d1f6e2ede64992112a6",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
-   "players": [
-    "Marco Novák",
-    "Firas Daud"
-   ],
-   "books": {}
-  },
-  {
-   "id": "577097bc39ce3866db5cd23d5331873e",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
-   "players": [
-    "Ivan Buchinger",
-    "Gokhan Aksu"
-   ],
-   "books": {}
-  },
-  {
-   "id": "8b887921d41ac53a428858453cd83030",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
-   "players": [
-    "Robin Chaloupka",
-    "Jan Holzer"
-   ],
-   "books": {}
-  },
-  {
-   "id": "beb50b965746a7aefefc907de98f6ed5",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
-   "players": [
-    "Karlos Vémola",
-    "Tomasz Narkun"
-   ],
-   "books": {}
-  },
-  {
-   "id": "01917975a860dbdac9d967d232e8da54",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T17:00:00Z",
-   "players": [
-    "Marc Doussis",
-    "Paweł Biernat"
-   ],
-   "books": {}
-  },
-  {
-   "id": "80b58f3b4834b46fc1e794e4aa690e36",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-29T18:00:00Z",
-   "players": [
-    "Krzysztof Jotko",
-    "Makhmud Muradov"
-   ],
-   "books": {}
-  },
   {
    "id": "c1de4cdd3b4c6ec4ca9b412553e08241",
    "sport_key": "mma_mixed_martial_arts",
@@ -132,94 +33,6 @@
    "books": {}
   },
   {
-   "id": "c0d24eeb24d69c7f938f38f857924c72",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-31T05:00:00Z",
-   "players": [
-    "Justin Gaethje",
-    "Ilia Topuria"
-   ],
-   "books": {}
-  },
-  {
-   "id": "944dd8a4945ba0df2c4370de73387c5d",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2026-12-31T17:00:00Z",
-   "players": [
-    "Conor McGregor",
-    "Jorge Masvidal"
-   ],
-   "books": {}
-  },
-  {
-   "id": "f270ef6ee2185e18fb06a519ce69ff22",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2027-01-01T03:00:00Z",
-   "players": [
-    "Natalia Silva",
-    "Alexa Grasso"
-   ],
-   "books": {}
-  },
-  {
-   "id": "8488c2a34f7093513d463d4b2730572e",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2027-01-01T03:00:00Z",
-   "players": [
-    "Khamzat Chimaev",
-    "Paulo Henrique Costa"
-   ],
-   "books": {}
-  },
-  {
-   "id": "e697d4df59aa825d85fa764db999757f",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2027-01-01T03:00:00Z",
-   "players": [
-    "Sean Strickland",
-    "Khamzat Chimaev"
-   ],
-   "books": {}
-  },
-  {
-   "id": "408347757571816aeae5ff71d1fd3849",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2027-01-01T03:00:00Z",
-   "players": [
-    "Max Holloway",
-    "Paddy Pimblett"
-   ],
-   "books": {}
-  },
-  {
-   "id": "ead94688d843f96aba0f1486ce663b61",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2027-01-01T03:00:00Z",
-   "players": [
-    "Sean Strickland",
-    "Nassourdine Imavov"
-   ],
-   "books": {}
-  },
-  {
-   "id": "8ecba67676067ae49594bb3f9bc86673",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2027-01-01T03:00:00Z",
-   "players": [
-    "Valentina Shevchenko",
-    "Natalia Silva"
-   ],
-   "books": {}
-  },
-  {
    "id": "086f668a953e33488ccbe3902b5d3abb",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
@@ -234,30 +47,30 @@
       "Steve Garcia Jr.": 1.6,
       "Yair Rodriguez": 2.2
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:53Z"
     },
     "betclic_fr": {
      "prices": {
-      "Steve Garcia Jr.": 1.63,
-      "Yair Rodriguez": 2.15
+      "Steve Garcia Jr.": 1.76,
+      "Yair Rodriguez": 1.95
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "pinnacle": {
      "prices": {
-      "Steve Garcia Jr.": 1.7,
-      "Yair Rodriguez": 2.21
+      "Steve Garcia Jr.": 1.81,
+      "Yair Rodriguez": 2.05
      },
-     "last_update": "2026-12-29T13:51:08Z"
+     "last_update": "2026-12-29T22:19:38Z"
     }
    },
    "pinnacle_fair": {
-    "Steve Garcia Jr.": 0.5652,
-    "Yair Rodriguez": 0.4348
+    "Steve Garcia Jr.": 0.5311,
+    "Yair Rodriguez": 0.4689
    },
    "consensus_fair": {
-    "Yair Rodriguez": 0.429,
-    "Steve Garcia Jr.": 0.571
+    "Yair Rodriguez": 0.4548,
+    "Steve Garcia Jr.": 0.5452
    }
   },
   {
@@ -272,15 +85,15 @@
    "books": {
     "betclic_fr": {
      "prices": {
-      "Daniel Rodriguez": 4.2,
-      "Roberto Soldic": 1.15
+      "Daniel Rodriguez": 5.1,
+      "Roberto Soldic": 1.13
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     }
    },
    "consensus_fair": {
-    "Daniel Rodriguez": 0.215,
-    "Roberto Soldic": 0.785
+    "Daniel Rodriguez": 0.1814,
+    "Roberto Soldic": 0.8186
    }
   },
   {
@@ -298,14 +111,14 @@
       "Gabriel Bonfim": 1.64,
       "Sean Brady": 2.15
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.54,
       "Sean Brady": 2.1
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:53Z"
     }
    },
    "consensus_fair": {
@@ -328,14 +141,14 @@
       "Carlos Prates": 1.51,
       "Michael Morales": 2.38
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.54,
       "Michael Morales": 2.25
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:53Z"
     }
    },
    "consensus_fair": {
@@ -358,21 +171,21 @@
       "Joshua Van": 1.64,
       "Manel Kape": 2.15
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "unibet_fr": {
      "prices": {
       "Joshua Van": 1.59,
       "Manel Kape": 1.85
      },
-     "last_update": "2026-12-29T13:51:33Z"
+     "last_update": "2026-12-29T22:19:26Z"
     },
     "winamax_fr": {
      "prices": {
       "Joshua Van": 1.74,
       "Manel Kape": 1.96
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:53Z"
     }
    },
    "consensus_fair": {
@@ -395,21 +208,21 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.95,
       "Robert Whittaker": 1.52
      },
-     "last_update": "2026-12-29T13:51:33Z"
+     "last_update": "2026-12-29T22:19:26Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.05,
       "Robert Whittaker": 1.66
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:53Z"
     }
    },
    "consensus_fair": {
@@ -432,21 +245,21 @@
       "Benoit Saint-Denis": 3.35,
       "Quillan Salkilld": 1.28
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:53Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.1,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2026-12-29T13:51:33Z"
+     "last_update": "2026-12-29T22:19:26Z"
     }
    },
    "consensus_fair": {
@@ -480,14 +293,14 @@
       "Jorge Masvidal": 2.4,
       "Mike Perry": 1.5
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "winamax_fr": {
      "prices": {
       "Jorge Masvidal": 2.35,
       "Mike Perry": 1.45
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:53Z"
     }
    },
    "consensus_fair": {
@@ -510,26 +323,49 @@
       "Nassourdine Imavov": 1.9,
       "Sean Strickland": 1.8
      },
-     "last_update": "2026-12-29T13:51:27Z"
+     "last_update": "2026-12-29T22:18:44Z"
     },
     "winamax_fr": {
      "prices": {
       "Nassourdine Imavov": 1.94,
       "Sean Strickland": 1.74
      },
-     "last_update": "2026-12-29T13:50:41Z"
+     "last_update": "2026-12-29T22:18:54Z"
     },
     "unibet_fr": {
      "prices": {
       "Nassourdine Imavov": 1.85,
       "Sean Strickland": 1.75
      },
-     "last_update": "2026-12-29T13:51:33Z"
+     "last_update": "2026-12-29T22:19:26Z"
     }
    },
    "consensus_fair": {
     "Sean Strickland": 0.5182,
     "Nassourdine Imavov": 0.4818
+   }
+  },
+  {
+   "id": "ad07657f11f71504d66f201829451046",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2027-02-28T04:00:00Z",
+   "players": [
+    "Esteban Ribovics",
+    "Rafael Fiziev"
+   ],
+   "books": {
+    "betclic_fr": {
+     "prices": {
+      "Esteban Ribovics": 1.95,
+      "Rafael Fiziev": 1.76
+     },
+     "last_update": "2026-12-29T22:18:44Z"
+    }
+   },
+   "consensus_fair": {
+    "Esteban Ribovics": 0.4744,
+    "Rafael Fiziev": 0.5256
    }
   },
   {
@@ -709,21 +545,10 @@
    "books": {}
   },
   {
-   "id": "b81fa8e5959182c2129099e0fd6d6172",
+   "id": "3c04be7112e13f986a9ea7bc0d4cd1a6",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
-   "commence_time": "2028-01-01T00:00:00Z",
-   "players": [
-    "Jon Jones",
-    "Francis Ngannou"
-   ],
-   "books": {}
-  },
-  {
-   "id": "da9facc7d32071c5b55efb00b9e90069",
-   "sport_key": "mma_mixed_martial_arts",
-   "sport_title": "MMA",
-   "commence_time": "2028-06-02T02:00:00Z",
+   "commence_time": "2027-12-26T03:00:00Z",
    "players": [
     "Justin Gaethje",
     "Diego Lopes"
@@ -731,13 +556,24 @@
    "books": {}
   },
   {
-   "id": "c8b1398222d65fa5a9eaf87c3e5f87eb",
+   "id": "41d5a82e501fbcc700335d8fcffaa45a",
    "sport_key": "mma_mixed_martial_arts",
    "sport_title": "MMA",
-   "commence_time": "2028-06-02T02:00:00Z",
+   "commence_time": "2027-12-26T03:00:00Z",
    "players": [
     "Max Holloway",
     "Diego Lopes"
+   ],
+   "books": {}
+  },
+  {
+   "id": "b81fa8e5959182c2129099e0fd6d6172",
+   "sport_key": "mma_mixed_martial_arts",
+   "sport_title": "MMA",
+   "commence_time": "2028-01-01T00:00:00Z",
+   "players": [
+    "Jon Jones",
+    "Francis Ngannou"
    ],
    "books": {}
   },
