@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T22:19:58Z",
+ "fetched_at": "2026-12-30T13:04:17Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -47,21 +47,28 @@
       "Steve Garcia Jr.": 1.6,
       "Yair Rodriguez": 2.2
      },
-     "last_update": "2026-12-29T22:18:53Z"
+     "last_update": "2026-12-30T13:03:43Z"
     },
     "betclic_fr": {
      "prices": {
       "Steve Garcia Jr.": 1.76,
       "Yair Rodriguez": 1.95
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "pinnacle": {
      "prices": {
       "Steve Garcia Jr.": 1.81,
       "Yair Rodriguez": 2.05
      },
-     "last_update": "2026-12-29T22:19:38Z"
+     "last_update": "2026-12-30T13:03:52Z"
+    },
+    "unibet_fr": {
+     "prices": {
+      "Steve Garcia Jr.": 1.62,
+      "Yair Rodriguez": 1.95
+     },
+     "last_update": "2026-12-30T13:04:04Z"
     }
    },
    "pinnacle_fair": {
@@ -69,8 +76,8 @@
     "Yair Rodriguez": 0.4689
    },
    "consensus_fair": {
-    "Yair Rodriguez": 0.4548,
-    "Steve Garcia Jr.": 0.5452
+    "Yair Rodriguez": 0.4546,
+    "Steve Garcia Jr.": 0.5454
    }
   },
   {
@@ -88,7 +95,7 @@
       "Daniel Rodriguez": 5.1,
       "Roberto Soldic": 1.13
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     }
    },
    "consensus_fair": {
@@ -111,14 +118,14 @@
       "Gabriel Bonfim": 1.64,
       "Sean Brady": 2.15
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.54,
       "Sean Brady": 2.1
      },
-     "last_update": "2026-12-29T22:18:53Z"
+     "last_update": "2026-12-30T13:03:43Z"
     }
    },
    "consensus_fair": {
@@ -141,14 +148,14 @@
       "Carlos Prates": 1.51,
       "Michael Morales": 2.38
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.54,
       "Michael Morales": 2.25
      },
-     "last_update": "2026-12-29T22:18:53Z"
+     "last_update": "2026-12-30T13:03:43Z"
     }
    },
    "consensus_fair": {
@@ -171,21 +178,21 @@
       "Joshua Van": 1.64,
       "Manel Kape": 2.15
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "unibet_fr": {
      "prices": {
       "Joshua Van": 1.59,
       "Manel Kape": 1.85
      },
-     "last_update": "2026-12-29T22:19:26Z"
+     "last_update": "2026-12-30T13:04:04Z"
     },
     "winamax_fr": {
      "prices": {
       "Joshua Van": 1.74,
       "Manel Kape": 1.96
      },
-     "last_update": "2026-12-29T22:18:53Z"
+     "last_update": "2026-12-30T13:03:43Z"
     }
    },
    "consensus_fair": {
@@ -208,21 +215,21 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.95,
       "Robert Whittaker": 1.52
      },
-     "last_update": "2026-12-29T22:19:26Z"
+     "last_update": "2026-12-30T13:04:04Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.05,
       "Robert Whittaker": 1.66
      },
-     "last_update": "2026-12-29T22:18:53Z"
+     "last_update": "2026-12-30T13:03:43Z"
     }
    },
    "consensus_fair": {
@@ -245,21 +252,21 @@
       "Benoit Saint-Denis": 3.35,
       "Quillan Salkilld": 1.28
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2026-12-29T22:18:53Z"
+     "last_update": "2026-12-30T13:03:43Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.1,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2026-12-29T22:19:26Z"
+     "last_update": "2026-12-30T13:04:04Z"
     }
    },
    "consensus_fair": {
@@ -293,14 +300,14 @@
       "Jorge Masvidal": 2.4,
       "Mike Perry": 1.5
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "winamax_fr": {
      "prices": {
       "Jorge Masvidal": 2.35,
       "Mike Perry": 1.45
      },
-     "last_update": "2026-12-29T22:18:53Z"
+     "last_update": "2026-12-30T13:03:43Z"
     }
    },
    "consensus_fair": {
@@ -323,21 +330,21 @@
       "Nassourdine Imavov": 1.9,
       "Sean Strickland": 1.8
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     },
     "winamax_fr": {
      "prices": {
       "Nassourdine Imavov": 1.94,
       "Sean Strickland": 1.74
      },
-     "last_update": "2026-12-29T22:18:54Z"
+     "last_update": "2026-12-30T13:03:43Z"
     },
     "unibet_fr": {
      "prices": {
       "Nassourdine Imavov": 1.85,
       "Sean Strickland": 1.75
      },
-     "last_update": "2026-12-29T22:19:26Z"
+     "last_update": "2026-12-30T13:04:04Z"
     }
    },
    "consensus_fair": {
@@ -360,7 +367,7 @@
       "Esteban Ribovics": 1.95,
       "Rafael Fiziev": 1.76
      },
-     "last_update": "2026-12-29T22:18:44Z"
+     "last_update": "2026-12-30T13:02:35Z"
     }
    },
    "consensus_fair": {
