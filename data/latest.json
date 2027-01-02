@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T22:24:37Z",
+ "fetched_at": "2027-01-02T12:33:42Z",
  "sports": [
   "mma_mixed_martial_arts"
  ],
@@ -25,21 +25,21 @@
       "Daniel Rodriguez": 6.4,
       "Roberto Soldic": 1.08
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "pinnacle": {
      "prices": {
       "Daniel Rodriguez": 6.54,
       "Roberto Soldic": 1.13
      },
-     "last_update": "2027-01-01T22:24:22Z"
+     "last_update": "2027-01-02T12:33:26Z"
     },
     "winamax_fr": {
      "prices": {
       "Daniel Rodriguez": 5.9,
       "Roberto Soldic": 1.08
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     }
    },
    "pinnacle_fair": {
@@ -66,37 +66,37 @@
       "Steve Garcia Jr.": 1.7,
       "Yair Rodriguez": 1.9
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     },
     "betclic_fr": {
      "prices": {
       "Steve Garcia Jr.": 1.76,
       "Yair Rodriguez": 1.95
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "pinnacle": {
      "prices": {
-      "Steve Garcia Jr.": 1.82,
-      "Yair Rodriguez": 2.05
+      "Steve Garcia Jr.": 1.73,
+      "Yair Rodriguez": 2.17
      },
-     "last_update": "2027-01-01T22:24:22Z"
+     "last_update": "2027-01-02T12:33:26Z"
     },
     "unibet_fr": {
      "prices": {
       "Steve Garcia Jr.": 1.62,
       "Yair Rodriguez": 1.95
      },
-     "last_update": "2027-01-01T22:24:23Z"
+     "last_update": "2027-01-02T12:32:50Z"
     }
    },
    "pinnacle_fair": {
-    "Steve Garcia Jr.": 0.5297,
-    "Yair Rodriguez": 0.4703
+    "Steve Garcia Jr.": 0.5564,
+    "Yair Rodriguez": 0.4436
    },
    "consensus_fair": {
-    "Yair Rodriguez": 0.4677,
-    "Steve Garcia Jr.": 0.5323
+    "Yair Rodriguez": 0.461,
+    "Steve Garcia Jr.": 0.539
    }
   },
   {
@@ -114,28 +114,28 @@
       "Gabriel Bonfim": 1.64,
       "Sean Brady": 2.15
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Gabriel Bonfim": 1.56,
       "Sean Brady": 2.15
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     },
     "pinnacle": {
      "prices": {
       "Gabriel Bonfim": 1.67,
       "Sean Brady": 2.28
      },
-     "last_update": "2027-01-01T22:24:22Z"
+     "last_update": "2027-01-02T12:33:26Z"
     },
     "unibet_fr": {
      "prices": {
       "Gabriel Bonfim": 1.48,
       "Sean Brady": 2.15
      },
-     "last_update": "2027-01-01T22:24:23Z"
+     "last_update": "2027-01-02T12:32:50Z"
     }
    },
    "pinnacle_fair": {
@@ -162,30 +162,30 @@
       "Carlos Prates": 1.51,
       "Michael Morales": 2.38
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Carlos Prates": 1.56,
       "Michael Morales": 2.3
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     },
     "pinnacle": {
      "prices": {
-      "Carlos Prates": 1.61,
-      "Michael Morales": 2.39
+      "Carlos Prates": 1.63,
+      "Michael Morales": 2.36
      },
-     "last_update": "2027-01-01T22:24:22Z"
+     "last_update": "2027-01-02T12:33:26Z"
     }
    },
    "pinnacle_fair": {
-    "Carlos Prates": 0.5975,
-    "Michael Morales": 0.4025
+    "Carlos Prates": 0.5915,
+    "Michael Morales": 0.4085
    },
    "consensus_fair": {
-    "Carlos Prates": 0.6017,
-    "Michael Morales": 0.3983
+    "Carlos Prates": 0.5997,
+    "Michael Morales": 0.4003
    }
   },
   {
@@ -203,37 +203,37 @@
       "Joshua Van": 1.64,
       "Manel Kape": 2.15
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "unibet_fr": {
      "prices": {
       "Joshua Van": 1.62,
       "Manel Kape": 1.91
      },
-     "last_update": "2027-01-01T22:24:23Z"
+     "last_update": "2027-01-02T12:32:50Z"
     },
     "winamax_fr": {
      "prices": {
       "Joshua Van": 1.68,
       "Manel Kape": 2.0
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     },
     "pinnacle": {
      "prices": {
       "Joshua Van": 1.76,
-      "Manel Kape": 2.12
+      "Manel Kape": 2.13
      },
-     "last_update": "2027-01-01T22:24:22Z"
+     "last_update": "2027-01-02T12:33:26Z"
     }
    },
    "pinnacle_fair": {
-    "Joshua Van": 0.5464,
-    "Manel Kape": 0.4536
+    "Joshua Van": 0.5476,
+    "Manel Kape": 0.4524
    },
    "consensus_fair": {
-    "Joshua Van": 0.5496,
-    "Manel Kape": 0.4504
+    "Joshua Van": 0.5499,
+    "Manel Kape": 0.4501
    }
   },
   {
@@ -251,28 +251,28 @@
       "Bogdan Guskov": 2.15,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "unibet_fr": {
      "prices": {
       "Bogdan Guskov": 1.95,
       "Robert Whittaker": 1.52
      },
-     "last_update": "2027-01-01T22:24:23Z"
+     "last_update": "2027-01-02T12:32:50Z"
     },
     "winamax_fr": {
      "prices": {
       "Bogdan Guskov": 2.1,
       "Robert Whittaker": 1.64
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     },
     "pinnacle": {
      "prices": {
       "Bogdan Guskov": 2.2,
       "Robert Whittaker": 1.71
      },
-     "last_update": "2027-01-01T22:24:22Z"
+     "last_update": "2027-01-02T12:33:26Z"
     }
    },
    "pinnacle_fair": {
@@ -299,28 +299,28 @@
       "Benoit Saint-Denis": 3.35,
       "Quillan Salkilld": 1.28
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.05,
       "Quillan Salkilld": 1.32
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     },
     "unibet_fr": {
      "prices": {
       "Benoit Saint-Denis": 3.1,
       "Quillan Salkilld": 1.18
      },
-     "last_update": "2027-01-01T22:24:23Z"
+     "last_update": "2027-01-02T12:32:50Z"
     },
     "pinnacle": {
      "prices": {
       "Benoit Saint-Denis": 3.76,
       "Quillan Salkilld": 1.29
      },
-     "last_update": "2027-01-01T22:24:22Z"
+     "last_update": "2027-01-02T12:33:26Z"
     }
    },
    "pinnacle_fair": {
@@ -358,14 +358,14 @@
       "Jorge Masvidal": 2.4,
       "Mike Perry": 1.5
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Jorge Masvidal": 2.35,
       "Mike Perry": 1.45
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     }
    },
    "consensus_fair": {
@@ -388,21 +388,21 @@
       "Nassourdine Imavov": 1.9,
       "Sean Strickland": 1.8
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Nassourdine Imavov": 1.94,
       "Sean Strickland": 1.74
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     },
     "unibet_fr": {
      "prices": {
       "Nassourdine Imavov": 1.85,
       "Sean Strickland": 1.75
      },
-     "last_update": "2027-01-01T22:24:23Z"
+     "last_update": "2027-01-02T12:32:50Z"
     }
    },
    "consensus_fair": {
@@ -425,14 +425,14 @@
       "Esteban Ribovics": 1.95,
       "Rafael Fiziev": 1.76
      },
-     "last_update": "2027-01-01T22:23:30Z"
+     "last_update": "2027-01-02T12:33:38Z"
     },
     "winamax_fr": {
      "prices": {
       "Esteban Ribovics": 1.9,
       "Rafael Fiziev": 1.7
      },
-     "last_update": "2027-01-01T22:22:26Z"
+     "last_update": "2027-01-02T12:33:27Z"
     }
    },
    "consensus_fair": {
